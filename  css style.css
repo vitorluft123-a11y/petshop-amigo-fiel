@@ -1,0 +1,41 @@
+/* Configurações Gerais */
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Padronização das imagens do carrossel */
+.carousel-img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(0.85);
+}
+
+/* Padronização das imagens dos cards de produtos */
+.product-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Acessibilidade: Link de salto visível ao navegar com a tecla TAB */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #ffc107;
+    color: #000;
+    padding: 8px 16px;
+    z-index: 1050;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Destaque visual de foco para usuários de teclado */
+a:focus, button:focus, input:focus, select:focus {
+    outline: 3px solid #ff9800 !important;
+    outline-offset: 2px;
+}
